@@ -1,0 +1,48 @@
+{
+  "system": "Verma six-mode MHD",
+  "variables": ["x", "y", "z", "a", "b", "c", "t"],
+  "h": "1/2",
+  "Pm": "2",
+  "r_inverse_squared": "1377/128",
+  "parameter_interval": ["3", "6"],
+  "field": [
+    [["yz", "3/4"], ["bc", "-3/4"], ["x", "-2"], ["t", "1"]],
+    [["xz", "7/4"], ["ac", "-7/4"], ["y", "-2"], ["t", "2"]],
+    [["xy", "-5/2"], ["ab", "5/2"], ["z", "-6"]],
+    [["yc", "5/4"], ["bz", "-5/4"], ["a", "-1"]],
+    [["xc", "5/4"], ["az", "-5/4"], ["b", "-1"]],
+    [["ay", "1/2"], ["xb", "-1/2"], ["c", "-3"]]
+  ],
+  "scaled_magnetic_energy": [["aa", "1/2"], ["bb", "1/2"], ["cc", "1/2"]],
+  "lyapunov": [["xx", "1/2"], ["yy", "1/2"], ["zz", "1/2"], ["aa", "1/2"], ["bb", "1/2"], ["cc", "1/2"]],
+  "absorption": {
+    "decay_rate": "1",
+    "forcing_coefficient": "5/2",
+    "uniform_squared_radius": "181",
+    "slack_squares": [
+      ["1/2", [["x", "1"], ["t", "-1"]]],
+      ["1/2", [["y", "1"], ["t", "-2"]]],
+      ["1", [["x", "1"]]],
+      ["1", [["y", "1"]]],
+      ["11/2", [["z", "1"]]],
+      ["1/2", [["a", "1"]]],
+      ["1/2", [["b", "1"]]],
+      ["5/2", [["c", "1"]]]
+    ]
+  },
+  "baseline": {
+    "scaled_upper_coefficient": "5/16",
+    "slack_squares": [
+      ["2", [["x", "1"], ["t", "-1/4"]]],
+      ["2", [["y", "1"], ["t", "-1/2"]]],
+      ["6", [["z", "1"]]],
+      ["2", [["c", "1"]]]
+    ]
+  },
+  "gram_margin": "3/1000000",
+  "adjoint_subcells": [8,4,2,2,2,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1],
+  "upper_certificate": "upper.json",
+  "equilibrium_certificate": "lower.json",
+  "sharp_certificate": "sharp.json",
+  "sharp_polynomials": "sharp_polynomials.json.gz"
+}
